@@ -21,6 +21,10 @@ importers:
         specifier: 4.0.4
         version: 4.0.4(@vitest/ui@4.0.4)
 
+  apps/server: {}
+
+  packages/lib: {}
+
 packages:
 
   '@babel/helper-string-parser@7.27.1':
